@@ -1,3 +1,3 @@
 name: e2e-service-test
 image:
-  tag: test-sha-16161531cbf15319f026692192c2f3f04c3d120f
+  tag: test-sha-154d667fbfa1b9806abf47aaa231260a4f6344c4
