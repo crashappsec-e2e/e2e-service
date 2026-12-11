@@ -1,0 +1,5 @@
+apiVersion: v2
+name: e2e-service
+description: e2e-service (Deployment + Service) for one env on the demo cluster
+type: application
+version: 0.1.0

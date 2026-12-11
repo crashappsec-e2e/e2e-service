@@ -1,0 +1,23 @@
+# Set per env in ../values-<env>.yaml: name is e2e-service-<env>.
+name: ""
+
+image:
+  registry: 032424782345.dkr.ecr.us-east-1.amazonaws.com
+  # One ECR repo for all envs; the tag carries the env.
+  repository: e2e/e2e-service
+  # Pinned to an <env>-sha-<commit> tag by .github/workflows/build.yml.
+  tag: ""
+
+replicas: 1
+port: 8080
+# Readiness and liveness probe path.
+healthPath: /healthz
+
+env: {}
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 128Mi
+  limits:
+    memory: 256Mi
