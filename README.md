@@ -29,8 +29,9 @@ then pins that tag in `deploy/values-<env>.yaml` and pushes to `main`.
 | ------- | ----------------------------------------- | -------------------------- |
 | test    | `https://chalk.test.crashoverride.run`    | `deploy/values-test.yaml`    |
 | staging | `https://chalk.staging.crashoverride.run` | `deploy/values-staging.yaml` |
+| amber-ridge | `https://chalk.amber-ridge.crashoverride.run` | `deploy/values-amber-ridge.yaml` |
 
-To add an env, add a matrix entry (there's a commented slot), a
+To add an env, add a matrix entry, a
 `deploy/values-<env>.yaml`, and its ArgoCD app.
 
 Runs on push to `main` (not for `deploy/**`, so pins don't rebuild), nightly,

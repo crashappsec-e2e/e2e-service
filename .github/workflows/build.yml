@@ -45,8 +45,8 @@ jobs:
             chalkapi: https://chalk.test.crashoverride.run
           - env: staging
             chalkapi: https://chalk.staging.crashoverride.run
-          # - env: <new env>
-          #   chalkapi: https://chalk.<new env host>
+          - env: amber-ridge
+            chalkapi: https://chalk.amber-ridge.crashoverride.run
     steps:
       - uses: actions/checkout@v4
       - uses: docker/setup-buildx-action@v3
