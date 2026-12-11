@@ -49,9 +49,12 @@ refuses to render until the first build pins a tag.
 The workflow fails at AWS or chalk until these exist:
 
 1. ECR repo `e2e/e2e-service` in `032424782345` (us-east-1), with mutable tags.
-2. OIDC role `arn:aws:iam::032424782345:role/GithubOIDCE2EService`, trusting
-   `repo:crashappsec-e2e/e2e-service:ref:refs/heads/main`, allowed to push to
-   `e2e/*` and pull `golden/*`.
+2. OIDC role `arn:aws:iam::032424782345:role/GithubOIDCE2eService`, trusting
+   main of this repo (the org's tokens carry the ID-based subject
+   `repo:crashappsec-e2e@367770169/e2e-service@1492470523:ref:refs/heads/main`),
+   allowed to push to `e2e/e2e-service` and pull `golden/*`.
+
+Items 1 and 2 are crashappsec/terraform#1598 (`demo/`).
 3. ArgoCD apps `e2e-service-<env>` in `crash-argo-apps` (`values.demo.yaml`)
    and a repo credential for `crashappsec-e2e/e2e-service`.
 4. Per env: its GitHub App installed on `crashappsec-e2e`, a `default` chalk
