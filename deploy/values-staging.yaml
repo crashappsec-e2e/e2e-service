@@ -1,3 +1,3 @@
 name: e2e-service-staging
 image:
-  tag: staging-sha-c82b654d8c1318e83e6e94756eda478e77719d98
+  tag: staging-sha-d271e85598c4cce8030c0f8afd1dd4cbb22bc231
